@@ -8,14 +8,12 @@ author_profile: true
   <h1>Shyam Sundar Debsarkar</h1>
 
   <h2>
-    AI Researcher | PhD, Computer Science |
-    University of Cincinnati
+    AI Research Scientist | Postdoctoral Scholar, Northwestern University | Ph.D., Computer Science
   </h2>
 
   <p>
     I build multimodal AI, foundation models, medical imaging,
-    RAG, agentic AI, and generative AI systems for scientific
-    and biomedical applications.
+    RAG, agentic AI, and generative AI systems for biomedical, scientific and enterprise applications.
   </p>
 
   <div class="hero-buttons">
@@ -28,13 +26,11 @@ author_profile: true
 
 ## Research & Engineering Profile
 
-...
-
 **Primary Areas:** Multimodal AI, Computer Vision, Medical Imaging, Computational Pathology, Foundation Models, LLMs, VLMs, Agentic AI, RAG, Generative AI, Diffusion Models, TEM Image Analysis.
 
 **Technical Stack:** Python, PyTorch, TensorFlow, OpenCV, scikit-learn, NumPy, Pandas, LangGraph, LangChain, FastAPI, FAISS, Pinecone, SentenceTransformers, Gradio, Docker, Git, AWS/Azure, HPC clusters with A100/V100/H100 GPUs.
 
-**Experience:** PhD research in AI primarily focused on Biomedical applications, AI Graduate Research Assistant at Procter & Gamble, and 6+ years of combined software architecture and AI research experience.
+**Experience:** PhD research in AI primarily focused on Biomedical and scientific applications, AI Graduate Research Assistant at Procter & Gamble, and 6+ years of combined software architecture and AI research experience.
 
 ---
 
@@ -44,6 +40,8 @@ author_profile: true
 - Built **SpaDiffHis**, a sparse-point guided diffusion framework for histopathology image synthesis and paired mask generation.
 - Developed an **LLM-guided multi-expert arbitration framework** for multimodal histopathology prediction, improving robustness and interpretability.
 - Built a **lab-specific RAG / agentic AI platform** for scientific document retrieval, multi-step reasoning, and workflow support at P&G.
+- Built a **label-free discovery method** that fuses embeddings from six foundation and vision-language models to find hidden patterns in large image collections without any labels (Neural Computing and Applications, 2026).
+- As a **Postdoctoral Scholar at Northwestern University**, building **weakly supervised models on gigapixel images** that estimate region-level percentages across whole slides, using foundation-model embeddings on HPC clusters.
 - Developed **DermPath AI Explorer**, an AI-assisted skin histopathology exploration tool using patch embeddings, clustering, UMAP, similarity search, and VLM/GPT-based morphology interpretation.
 - Worked on **TEM image denoising, segmentation, and continual learning**, improving image clarity and analysis accuracy.
 
