@@ -15,7 +15,7 @@ author_profile: true
 
 ## Professional Summary
 
-I am **Shyam Sundar Debsarkar**, completed PhD in Computer Science at the University of Cincinnati. My research focuses on building AI systems that combine **computer vision, medical imaging, multimodal learning, LLMs, VLMs, RAG, agentic AI, and generative AI** for clinically and scientifically meaningful applications.
+I am **Shyam Sundar Debsarkar**, a Postdoctoral Scholar at Northwestern University. I earned my Ph.D. in Computer Science at the University of Cincinnati. My research focuses on building AI systems that combine **computer vision, medical imaging, multimodal learning, LLMs, VLMs, RAG, agentic AI, and generative AI** for clinically and scientifically meaningful applications.
 
 My background combines **AI research and software engineering**, with more than 6 years of experience across academic research, industrial AI development, and software architecture. I am especially interested in developing reliable, interpretable, and deployable AI systems that can support biomedical discovery, computational pathology, scientific workflows, and real-world decision support.
 
@@ -49,9 +49,16 @@ My goal is to contribute to advanced AI systems that are technically strong, sci
 ## Industry and Research Experience
 
 <div class="project-card">
+<h3>Postdoctoral Scholar — Northwestern University</h3>
+<p>
+I build weakly supervised and foundation-model methods for gigapixel images, estimating region-level percentages across whole slides. I develop large-scale HPC pipelines, benchmark them against attention-based multiple instance learning, counting and segmentation baselines, and evaluate agreement with expert estimates.
+</p>
+</div>
+
+<div class="project-card">
 <h3>Doctoral Researcher — University of Cincinnati</h3>
 <p>
-I have led and contributed to multiple biomedical AI projects involving multimodal glioma classification, diffusion-based histopathology generation, multi-agentic LLM arbitration, VLM-based biomarker discovery, and segmentation/detection models for nuclei and small-particle analysis.
+I have led and contributed to multiple AI projects involving multimodal glioma classification, diffusion-based histopathology generation, multi-agentic LLM arbitration, VLM-based biomarker discovery, and segmentation/detection models for nuclei and small-particle analysis.
 </p>
 </div>
 
@@ -81,7 +88,7 @@ I developed healthcare-oriented software systems, including a mobile app used ac
 ## Research Identity
 
 <div class="project-card">
-<h3>Multimodal Biomedical AI</h3>
+<h3>Multimodal AI</h3>
 <p>
 I work on AI systems that integrate multiple sources of information, including histopathology images, clinical metadata, omics, microscopy images, and textual data. My research includes multimodal glioma classification, IDH1 mutation prediction, multimodal MIL, and biomarker discovery.
 </p>
@@ -117,7 +124,7 @@ Beyond model development, I build practical AI systems with retrieval, reasoning
   <div class="metric-box"><strong>0.936</strong>Accuracy in glioma classification</div>
   <div class="metric-box"><strong>42%</strong>Workflow improvement in lab-specific RAG system</div>
   <div class="metric-box"><strong>30k+</strong>WSI patches analyzed with VLM embeddings</div>
-  <div class="metric-box"><strong>10+</strong>Peer-reviewed publications</div>
+  <div class="metric-box"><strong>11</strong>Peer-reviewed publications</div>
   <div class="metric-box"><strong>A100/V100/H100</strong>Large-scale GPU/HPC experience</div>
 </div>
 
@@ -128,7 +135,7 @@ Beyond model development, I build practical AI systems with retrieval, reasoning
 <div class="project-card">
 <h3>PhD, Computer Science</h3>
 <p><strong>University of Cincinnati, USA</strong></p>
-<p>Research focus: AI, computer vision, medical imaging, multimodal learning, biomedical AI, and generative AI.</p>
+<p>Research focus: AI, computer vision, medical imaging, multimodal learning, healthcare AI, and generative AI.</p>
 </div>
 
 <div class="project-card">
