@@ -18,4 +18,4 @@ GitHub:
 https://github.com/shyamTum
 
 Location:
-Cincinnati, Ohio
+Chicago, IL
