@@ -54,6 +54,7 @@ author_profile: true
 A diffusion-based framework for generating realistic H&E histopathology images using sparse point-map conditioning. The system uses Stable Diffusion fine-tuning, contrastive feature preservation, and post-hoc mask generation to create paired synthetic images and segmentation masks.
 
 **Keywords:** Diffusion Models, Histopathology, Synthetic Data, Sparse Point Conditioning, Contrastive Learning, Nuclei Segmentation.
+**Links:** [Paper (IEEE JBHI)](https://doi.org/10.1109/JBHI.2026.3705191)
 
 ---
 
@@ -62,6 +63,7 @@ A diffusion-based framework for generating realistic H&E histopathology images u
 A multimodal AI framework where multiple expert models analyze medical imaging data and an LLM-guided arbitration mechanism improves final decision-making. The goal is to improve robustness, interpretability, and reliability over single-model prediction.
 
 **Keywords:** LLMs, Multi-Expert AI, Multimodal Learning, Histopathology, Arbitration, Interpretability.
+**Links:** [Paper (CMIG)](https://doi.org/10.1016/j.compmedimag.2026.102704)
 
 ---
 
@@ -70,6 +72,7 @@ A multimodal AI framework where multiple expert models analyze medical imaging d
 A biomedical AI pipeline combining whole-slide histopathology images and clinical information for glioma classification and mutation prediction. The work demonstrates strong multimodal fusion performance with **AUC 0.967 / Accuracy 0.936**.
 
 **Keywords:** WSI, Clinical Fusion, Glioma, IDH1 Mutation, Multimodal AI, Medical Imaging.
+**Links:** [Glioma subtype paper (IEEE Access)](https://ieeexplore.ieee.org/document/10946995) · [IDH1 mutation paper (CBM)](https://doi.org/10.1016/j.compbiomed.2024.108902)
 
 ---
 
@@ -78,12 +81,14 @@ A biomedical AI pipeline combining whole-slide histopathology images and clinica
 A retrieval-augmented AI platform for laboratory-specific scientific documents. The system integrates vector search, LLM reasoning, LangGraph/LangChain-based agentic workflow design, and FastAPI/Gradio interfaces for scientific question answering.
 
 **Keywords:** RAG, Agentic AI, LangGraph, LangChain, FAISS, SentenceTransformers, FastAPI, Gradio.
+**Links:** [GitHub](https://github.com/shyamTum/RAG-Based-Agentic-AI-Platform-for-Practical-Laboratory-Used)
 
 ---
 
 ### DermPath AI Explorer
 
 An AI-assisted dermatopathology image exploration tool for unlabeled skin histopathology images. The system processes CZI/WSI images into patches, filters background regions, extracts CLIP/DINOv2 embeddings, visualizes UMAP clusters, performs similar-patch retrieval, and supports cautious VLM/GPT-based morphology interpretation.
+**Links:** [GitHub](https://github.com/shyamTum/DermPath-AI-Explorer)
 
 **Keywords:** Dermatopathology, CZI Images, CLIP, DINOv2, UMAP, Clustering, Similarity Search, VLM Interpretation.
 
